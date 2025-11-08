@@ -1,0 +1,38 @@
+{% extends 'parent.html' %}
+{% block parent %}
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">Add Service Details</h2>
+    <div class="w-50 mx-auto border shadow p-4 bg-light rounded">
+        <form method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+            
+            <!-- Service Title -->
+            <div class="mb-3">
+                <label for="title" class="form-label">Service Title</label>
+                <input type="text" name="title" id="title" class="form-control" placeholder="Enter service title" required>
+            </div>
+
+            <!-- Description -->
+            <div class="mb-3">
+                <label for="description" class="form-label">Description</label>
+                <textarea name="description" id="description" class="form-control" placeholder="Enter service description" rows="3" required></textarea>
+            </div>
+
+            <!-- Service Charge -->
+            <div class="mb-3">
+                <label for="service_charge" class="form-label">Service Charge</label>
+                <input type="number" name="service_charge" id="service_charge" class="form-control" placeholder="Enter service charge" required>
+            </div>
+
+            <!-- Photo -->
+            <div class="mb-3">
+                <label for="photo" class="form-label">Upload Image</label>
+                <input type="file" name="photo" id="photo" class="form-control" required>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-success w-100">Add Service</button>
+        </form>
+    </div>
+</div>
+{% endblock parent %}

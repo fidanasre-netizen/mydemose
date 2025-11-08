@@ -1,0 +1,16 @@
+{% extends 'parent.html' %}
+{% block parent %}
+
+<div class="container mt-5">
+    <h3 class="text-center text-primary mb-4">Edit Service</h3>
+
+    <form action="" method="post">
+        {% csrf_token %}
+        <table class="table">
+            {{form.as_table}}
+        </table>
+
+        <button class="btn btn-info">Update</button>
+    </form>
+
+{% endblock parent %}

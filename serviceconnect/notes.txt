@@ -1,0 +1,23 @@
+| Column       | Description                                   |
+| -------------| --------------------------------------------- |
+| id           | Primary key (unique ID for each user)         |
+| password     | Hashed password (not readable plain text)     |
+| last_login   | Date/time of last login                       |
+| is_superuser | True if the user is a superuser (full access) |
+| username     | User’s unique username                        |
+| first_name   | First name                                    |
+| last_name    | Last name                                     |
+| email        | Email address                                 |
+| is_staff     | True if the user can log in to the admin site |
+| is_active    | True if the account is active                 |
+| date_joined  | Date/time when the user was created           |
+________________________________________________________________
+
+________________________________________________________________________
+| Field        | Description            | Default | Access Level        |
+| -------------| ---------------------- | ------- | ------------------- |
+| is_staff     | Can access admin panel | False   | Admin access        |
+| is_active    | Is account active      | True    | Login access        |
+| is_superuser | Has all permissions    | False   | Full system control |
+________________________________________________________________________
+

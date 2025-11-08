@@ -1,0 +1,14 @@
+a) ForeignKey
+
+Used for many-to-one relationships.
+_delete=models.CASCADE: If the Category is deleted, all related Product objects are automatically deleted.
+
+b)OneToOneField
+
+Used for one-to-one relationships.
+user = models.OneToOneField(User, on_delete=models.CASCADE)
+
+c)ManyToManyField
+
+No on_delete here, because it’s a separate table linking the two
+
